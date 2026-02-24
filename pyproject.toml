@@ -1,0 +1,19 @@
+[project]
+name = "polymarket-telegram-bot"
+version = "0.1.0"
+description = "Automated Polymarket streak-reversal bot with Telegram controls"
+requires-python = ">=3.11"
+dependencies = [
+  "aiogram>=3.13.1",
+  "aiohttp>=3.10.10",
+  "sqlalchemy>=2.0.35",
+  "pydantic>=2.9.2",
+  "pydantic-settings>=2.5.2",
+  "aiosqlite>=0.20.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3.3", "pytest-asyncio>=0.24.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
